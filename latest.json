@@ -1,0 +1,10 @@
+{
+  "versionCode": 2,
+  "versionName": "1.2.0",
+  "version": "1.2.0",
+  "apkUrl": "https://github.com/AstroMediaPlayer/astromediaplayer.github.io/releases/latest/download/astro-tv.apk",
+  "downloadUrl": "https://github.com/AstroMediaPlayer/astromediaplayer.github.io/releases/latest/download/astro-tv.apk",
+  "sha256": "af8f1490c53d2c420c1eeed88cc84ed63bcc8edab76d849455b9edf0c1208080",
+  "sizeBytes": 67452996,
+  "releaseNotes": "Astro TV 1.2.0: the first Android TV, Google TV, and NVIDIA Shield release from Astro Media Company. Includes the Free tier, Astro TV Pro lifetime unlock with license keys and TV QR checkout, and Data Sync backup and restore. Astro TV is a player only and does not include channels, playlists, or media content."
+}
