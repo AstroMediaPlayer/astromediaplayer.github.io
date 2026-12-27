@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Checkout canceled — Astro TV</title>
+  <meta name="description" content="Checkout was canceled. No charge was made.">
+  <meta name="theme-color" content="#050507">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="/"><span class="mark" aria-hidden="true">A</span> Astro TV</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="/#features">Features</a>
+        <a href="/#pricing">Pricing</a>
+        <a href="/checkout/" aria-current="page">Activate TV</a>
+        <a class="nav-cta" href="/support/">Support</a>
+      </nav>
+    </div>
+  </header>
+  <main class="checkout-shell">
+    <article class="card checkout-card center">
+      <div class="status-icon neutral" aria-hidden="true">–</div>
+      <h1 style="font-size: clamp(1.8rem, 6vw, 2.4rem);">Checkout canceled—no charge was made</h1>
+      <p class="lead" style="font-size: 1.05rem; margin-left: auto; margin-right: auto;">You can return to checkout whenever you are ready, or go back to the Astro TV home page.</p>
+      <div class="actions" style="justify-content: center;">
+        <a class="btn btn-primary" id="back-checkout" href="/checkout/">Back to checkout</a>
+        <a class="btn btn-ghost" href="/">Home</a>
+      </div>
+      <p class="fine">Questions? <a href="mailto:AstroMediaCompanyInc@gmail.com">AstroMediaCompanyInc@gmail.com</a></p>
+    </article>
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <p>© 2026 Astro Media Company. All rights reserved.<br><a href="mailto:AstroMediaCompanyInc@gmail.com">AstroMediaCompanyInc@gmail.com</a></p>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="/privacy/">Privacy</a>
+        <a href="/terms/">Terms</a>
+        <a href="/support/">Support</a>
+        <a href="/checkout/">Checkout</a>
+      </nav>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      var link = document.getElementById("back-checkout");
+      if (window.location.search) link.href = "/checkout/" + window.location.search;
+    })();
+  </script>
+</body>
+</html>
