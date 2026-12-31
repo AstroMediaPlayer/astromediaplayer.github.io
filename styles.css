@@ -464,3 +464,11 @@ footer p { margin: 0; }
   .soon-grid { grid-template-columns: 1fr; }
   .app-actions .btn, .btn-lg { width: 100%; }
 }
+
+img.brand-logo {
+  display: block;
+  flex: 0 0 34px;
+  width: 34px;
+  height: 34px;
+  object-fit: contain;
+}
