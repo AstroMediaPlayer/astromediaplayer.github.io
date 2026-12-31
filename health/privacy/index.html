@@ -40,16 +40,17 @@
 
       <h2>AI assistants</h2>
       <p>AI assistants can read health data and save goals, plans, and workouts only after the user signs in and approves the requested scopes. The user can revoke a connected AI app in the app. No health data is sent to an AI assistant before that consent.</p>
-      <p>Oura data is shared with AI assistants you connect and with Ask Coach only if you turn on "Allow AI access to Oura data" in Astro Health. You can turn it off anytime, and Oura data is then hidden from those AI features.</p>
+      <p>Oura data shows in the app but isn't shared with AI assistants. Oura data isn't available to AI assistants you connect or to Ask Coach.</p>
 
       <h2>What we do not do</h2>
       <p>We do not sell health data, do not use it for advertising, and do not share it with data brokers.</p>
 
       <h2>Security</h2>
-      <p>Tokens for connected services and AI access are stored hashed or in protected storage; access is limited to the signed-in user.</p>
+      <p>Access and refresh tokens for connected services, including Oura, are encrypted at rest with AES-256-GCM before they are stored, and are kept in a private database area that apps cannot read. AI access keys and AI assistant tokens are stored only as hashes. Access is limited to the signed-in user.</p>
 
       <h2>Deletion</h2>
       <p>To request deletion, email <a href="mailto:AstroMediaCompanyInc@gmail.com">AstroMediaCompanyInc@gmail.com</a>. We delete the account's stored health data and connections.</p>
+      <p>You can disconnect Oura in the app. Disconnecting revokes Astro Health's access at Oura and deletes the saved Oura sign-in, and you can choose to also delete the Oura data stored in Astro Health. When you disconnect Oura or ask us to delete your Oura data, we delete that stored Oura data within 72 hours.</p>
 
       <h2>Contact</h2>
       <p>Astro Media Company, a Florida sole proprietorship<br><a href="mailto:AstroMediaCompanyInc@gmail.com">AstroMediaCompanyInc@gmail.com</a></p>
